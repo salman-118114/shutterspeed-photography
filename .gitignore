@@ -1,0 +1,5 @@
+_qa/
+cand/
+shots_*
+cands.txt
+fetchc.py
